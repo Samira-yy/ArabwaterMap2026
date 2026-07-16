@@ -1,0 +1,1666 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Arab World Desalination Plants Database",
+    "total_plants": 72,
+    "created": "2026-02-28"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.8797,
+          23.6636
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Barka IV IWP",
+        "capacity_m3_day": 281000,
+        "capacity_migd": 61.8,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "Barka Desalination Company",
+        "cost_usd_million": 300,
+        "description_en": "Largest RO desalination plant in Oman with 281,000 m3/day capacity. Provides 20% of Sultanate's water.",
+        "description_ar": "أكبر محطة تحلية بتقنية التناضح العكسي في عمان بطاقة ٢٨١ ألف م³ يومياً.",
+        "image_url": "https://www.barkadesalination.com/assets/hero_bg.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.881,
+          23.665
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Barka V IWP",
+        "capacity_m3_day": 100000,
+        "capacity_migd": 22,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2024,
+        "operator": "Nama Power & Water Procurement",
+        "cost_usd_million": 52,
+        "description_en": "Phase 5 expansion commissioned June 2024. Adds 100,000 m3/day capacity.",
+        "description_ar": "توسعة المرحلة الخامسة بدأت التشغيل يونيو ٢٠٢٤.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.4292,
+          23.6167
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Al Ghubrah II IWP",
+        "capacity_m3_day": 191000,
+        "capacity_migd": 42,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2016,
+        "operator": "Muscat City Desalination Company",
+        "cost_usd_million": 215,
+        "description_en": "Serves Muscat metropolitan area. Uses dissolved air flotation pre-treatment.",
+        "description_ar": "تخدم منطقة مسقط الحضرية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.9031,
+          23.2569
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Qurayyat IWP",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "Qurayyat Desalination Company",
+        "cost_usd_million": 280,
+        "description_en": "Modern RO plant serving Muscat zone with advanced membrane filtration.",
+        "description_ar": "محطة تحلية حديثة تخدم منطقة مسقط.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.7367,
+          24.3658
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Sohar IWP",
+        "capacity_m3_day": 250000,
+        "capacity_migd": 55,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2016,
+        "operator": "Nama Power & Water Procurement",
+        "cost_usd_million": 320,
+        "description_en": "Supplies North Al Batinah, Al Buraimi, and Al Dhahirah governorates.",
+        "description_ar": "تمد محافظات شمال الباطنة والبريمي والظاهرة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.5289,
+          22.5667
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Sur II IWP",
+        "capacity_m3_day": 132000,
+        "capacity_migd": 29,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2012,
+        "operator": "Sharqiyah Desalination Company",
+        "cost_usd_million": 180,
+        "description_en": "Serves Al Sharqiyah South governorate and Sur city.",
+        "description_ar": "تخدم محافظة جنوب الشرقية ومدينة صور.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.0925,
+          17.0157
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Salalah III IWP",
+        "capacity_m3_day": 113650,
+        "capacity_migd": 25,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "Dhofar Desalination Company",
+        "cost_usd_million": 140,
+        "description_en": "Primary water source for Dhofar governorate. 113,650 m3/day.",
+        "description_ar": "المصدر الرئيسي للمياه لمحافظة ظفار.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.878,
+          23.662
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Barka I IWPP",
+        "capacity_m3_day": 40000,
+        "capacity_migd": 8.8,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2009,
+        "operator": "Nama Power & Water Procurement",
+        "cost_usd_million": 80,
+        "description_en": "Combined power and water plant. MSF technology.",
+        "description_ar": "محطة طاقة ومياه مشتركة. تقنية MSF.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.8785,
+          23.6625
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Barka II IWPP",
+        "capacity_m3_day": 50000,
+        "capacity_migd": 11,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2012,
+        "operator": "Nama Power & Water Procurement",
+        "cost_usd_million": 95,
+        "description_en": "Second Barka combined cycle plant. MSF desalination.",
+        "description_ar": "محطة بركاء الثانية. تحلية MSF.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.428,
+          23.616
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Al Ghubrah I",
+        "capacity_m3_day": 45000,
+        "capacity_migd": 10,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 1990,
+        "operator": "NWS",
+        "cost_usd_million": 60,
+        "description_en": "One of the oldest desalination plants in Oman. MSF thermal.",
+        "description_ar": "واحدة من أقدم محطات التحلية في عمان.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.1833,
+          23.3875
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Rusayl IWPP",
+        "capacity_m3_day": 35000,
+        "capacity_migd": 7.7,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2013,
+        "operator": "Nama Power & Water Procurement",
+        "cost_usd_million": 70,
+        "description_en": "Power and water co-generation plant serving Muscat zone.",
+        "description_ar": "محطة توليد طاقة ومياه مشتركة تخدم منطقة مسقط.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.3833,
+          22.85
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Manah IWPP",
+        "capacity_m3_day": 10000,
+        "capacity_migd": 2.2,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2007,
+        "operator": "Nama Power & Water Procurement",
+        "cost_usd_million": 45,
+        "description_en": "Small combined cycle plant in Al Dakhiliyah governorate.",
+        "description_ar": "محطة صغيرة في محافظة الداخلية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.43,
+          23.6175
+        ]
+      },
+      "properties": {
+        "country": "Oman",
+        "plant_name": "Ghubrah III IWP",
+        "capacity_m3_day": 300000,
+        "capacity_migd": 66,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2025,
+        "operator": "Capital Desalination Company",
+        "cost_usd_million": 300,
+        "description_en": "Largest desalination plant in Oman. 300,000 m3/day. Advanced RO.",
+        "description_ar": "أكبر محطة تحلية في عمان. ٢٠٠ ألف م³ يومياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.1389,
+          27.5367
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Ras Al Khair",
+        "capacity_m3_day": 1036000,
+        "capacity_migd": 228,
+        "technology": "Hybrid (MSF + RO)",
+        "year_commissioned": 2014,
+        "operator": "SWCC",
+        "cost_usd_million": 7200,
+        "description_en": "World's largest hybrid desalination plant. Serves 3.5 million people in Riyadh.",
+        "description_ar": "أكبر محطة تحلية هجينة في العالم.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5232,
+          20.6801
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Shoaiba",
+        "capacity_m3_day": 880000,
+        "capacity_migd": 194,
+        "technology": "Hybrid (MSF + RO)",
+        "year_commissioned": 2020,
+        "operator": "SWCC",
+        "cost_usd_million": 850,
+        "description_en": "Third largest integrated water and power plant globally. Serves Jeddah.",
+        "description_ar": "ثالث أكبر محطة مياه وطاقة متكاملة عالمياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.6586,
+          27.0092
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Jubail Water & Power",
+        "capacity_m3_day": 800000,
+        "capacity_migd": 176,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2017,
+        "operator": "JWAP Company",
+        "cost_usd_million": 900,
+        "description_en": "One of the largest RO plants in Saudi Arabia. Serves Eastern Province.",
+        "description_ar": "من أكبر محطات RO في السعودية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.2,
+          26.2667
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Al Khobar II",
+        "capacity_m3_day": 630000,
+        "capacity_migd": 139,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "SWCC",
+        "cost_usd_million": 500,
+        "description_en": "Large-scale RO plant on Eastern coast. 630,000 m3/day.",
+        "description_ar": "محطة RO واسعة النطاق على الساحل الشرقي.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.515,
+          20.67
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Shuaiba 3",
+        "capacity_m3_day": 600000,
+        "capacity_migd": 132,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2015,
+        "operator": "SWCC",
+        "cost_usd_million": 821,
+        "description_en": "Major RO desalination plant near Jeddah. 600,000 m3/day.",
+        "description_ar": "محطة تحلية RO كبرى قرب جدة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0617,
+          24.0892
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Yanbu 4",
+        "capacity_m3_day": 450000,
+        "capacity_migd": 99,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2021,
+        "operator": "SWCC",
+        "cost_usd_million": 880,
+        "description_en": "Located in Madinah Province. 450,000 m3/day RO desalination.",
+        "description_ar": "تقع في منطقة المدينة المنورة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1728,
+          21.5433
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Jeddah",
+        "capacity_m3_day": 380000,
+        "capacity_migd": 84,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2012,
+        "operator": "SWCC",
+        "cost_usd_million": 420,
+        "description_en": "Major MSF plant serving Jeddah metropolitan area.",
+        "description_ar": "محطة MSF كبرى تخدم جدة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.67,
+          27.02
+        ]
+      },
+      "properties": {
+        "country": "Saudi Arabia",
+        "plant_name": "Al Jubail 3A",
+        "capacity_m3_day": 570000,
+        "capacity_migd": 125,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2022,
+        "operator": "SWCC",
+        "cost_usd_million": 650,
+        "description_en": "Recent addition to Jubail. 570,000 m3/day RO plant.",
+        "description_ar": "إضافة حديثة لطاقة تحلية الجبيل.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.1172,
+          25.0597
+        ]
+      },
+      "properties": {
+        "country": "UAE",
+        "plant_name": "Jebel Ali",
+        "capacity_m3_day": 2228000,
+        "capacity_migd": 490,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 1990,
+        "operator": "DEWA",
+        "cost_usd_million": 3000,
+        "description_en": "World's largest MSF desalination complex. 2.228 million m3/day.",
+        "description_ar": "أكبر مجمع تحلية MSF في العالم.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.6167,
+          24.85
+        ]
+      },
+      "properties": {
+        "country": "UAE",
+        "plant_name": "Taweelah RO",
+        "capacity_m3_day": 909200,
+        "capacity_migd": 200,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2022,
+        "operator": "ACWA Power, Mubadala, TAQA",
+        "cost_usd_million": 874,
+        "description_en": "World's largest single-unit SWRO plant. 909,200 m3/day.",
+        "description_ar": "أكبر محطة RO أحادية في العالم.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.33,
+          25.1167
+        ]
+      },
+      "properties": {
+        "country": "UAE",
+        "plant_name": "Fujairah",
+        "capacity_m3_day": 1045361,
+        "capacity_migd": 230,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2004,
+        "operator": "FEWA",
+        "cost_usd_million": 680,
+        "description_en": "One of UAE's largest desalination facilities. 1.045 million m3/day.",
+        "description_ar": "من أكبر منشآت التحلية في الإمارات.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.705,
+          25.565
+        ]
+      },
+      "properties": {
+        "country": "UAE",
+        "plant_name": "Umm Al Quwain",
+        "capacity_m3_day": 681900,
+        "capacity_migd": 150,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2023,
+        "operator": "ACWA Power, EWEC",
+        "cost_usd_million": 797,
+        "description_en": "Large-scale RO plant commissioned 2023. Serves Northern Emirates.",
+        "description_ar": "محطة RO واسعة النطاق بدأت ٢٠٢٣.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.62,
+          24.855
+        ]
+      },
+      "properties": {
+        "country": "UAE",
+        "plant_name": "Taweelah A1",
+        "capacity_m3_day": 385000,
+        "capacity_migd": 84.8,
+        "technology": "MED + MSF",
+        "year_commissioned": 2008,
+        "operator": "Abu Dhabi WEA",
+        "cost_usd_million": 280,
+        "description_en": "Combined MSF and MED plant. 84.8 MIGD water + 1,672.5 MW power.",
+        "description_ar": "محطة MSF و MED مشتركة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.621,
+          24.856
+        ]
+      },
+      "properties": {
+        "country": "UAE",
+        "plant_name": "Taweelah A2",
+        "capacity_m3_day": 591000,
+        "capacity_migd": 130,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2010,
+        "operator": "Abu Dhabi WEA",
+        "cost_usd_million": 450,
+        "description_en": "Large MSF complex. 130 MIGD. Critical for Abu Dhabi water security.",
+        "description_ar": "مجمع MSF كبير. بنية تحتية حرجة لأمن مياه أبوظبي.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.3167,
+          28.75
+        ]
+      },
+      "properties": {
+        "country": "Kuwait",
+        "plant_name": "Al Zour North",
+        "capacity_m3_day": 485000,
+        "capacity_migd": 107,
+        "technology": "Multi-Effect Distillation (MED)",
+        "year_commissioned": 2016,
+        "operator": "Shamal Az-Zour Al-Oula",
+        "cost_usd_million": 2800,
+        "description_en": "Kuwait's first PPP and largest desalination plant.",
+        "description_ar": "أول شراكة عامة-خاصة وأكبر محطة تحلية في الكويت.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.315,
+          28.745
+        ]
+      },
+      "properties": {
+        "country": "Kuwait",
+        "plant_name": "Al Zour South",
+        "capacity_m3_day": 672000,
+        "capacity_migd": 148,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 1988,
+        "operator": "Ministry of Electricity & Water",
+        "cost_usd_million": 1200,
+        "description_en": "Established 1988. One of Kuwait's oldest combined facilities.",
+        "description_ar": "أنشئت ١٩٨٨. من أقدم المنشآت المشتركة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7833,
+          29.35
+        ]
+      },
+      "properties": {
+        "country": "Kuwait",
+        "plant_name": "Doha West",
+        "capacity_m3_day": 773000,
+        "capacity_migd": 170.4,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 2008,
+        "operator": "Ministry of Electricity & Water",
+        "cost_usd_million": 950,
+        "description_en": "Largest water producer in Kuwait with 170.4 MIGD.",
+        "description_ar": "أكبر منتج مياه في الكويت.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.935,
+          29.34
+        ]
+      },
+      "properties": {
+        "country": "Kuwait",
+        "plant_name": "Shuwaikh",
+        "capacity_m3_day": 136000,
+        "capacity_migd": 30,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 1985,
+        "operator": "Ministry of Electricity & Water",
+        "cost_usd_million": 220,
+        "description_en": "Historic desalination plant. 30 MIGD. MSF technology.",
+        "description_ar": "محطة تحلية تاريخية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.785,
+          29.352
+        ]
+      },
+      "properties": {
+        "country": "Kuwait",
+        "plant_name": "Doha East (Planned)",
+        "capacity_m3_day": 227000,
+        "capacity_migd": 50,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2026,
+        "operator": "KISR",
+        "cost_usd_million": 450,
+        "description_en": "New SWRO plant planned with 50 MIGD capacity.",
+        "description_ar": "محطة SWRO جديدة مخططة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5222,
+          25.9369
+        ]
+      },
+      "properties": {
+        "country": "Qatar",
+        "plant_name": "Ras Laffan C",
+        "capacity_m3_day": 286000,
+        "capacity_migd": 63,
+        "technology": "Multi-Effect Distillation (MED)",
+        "year_commissioned": 2011,
+        "operator": "Ras Girtas Power Company",
+        "cost_usd_million": 3900,
+        "description_en": "Mega project with 2,730 MW power + 286,000 m3/day water.",
+        "description_ar": "مشروع ضخم بطاقة ٢٨٦ ألف م³ يومياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4667,
+          25.3167
+        ]
+      },
+      "properties": {
+        "country": "Qatar",
+        "plant_name": "Ras Abu Fontas A3",
+        "capacity_m3_day": 165000,
+        "capacity_migd": 36,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2017,
+        "operator": "ACCIONA, KAHRAMAA",
+        "cost_usd_million": 190,
+        "description_en": "First large-scale RO plant in Qatar. Serves 1.1 million people.",
+        "description_ar": "أول محطة RO واسعة النطاق في قطر.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.467,
+          25.317
+        ]
+      },
+      "properties": {
+        "country": "Qatar",
+        "plant_name": "Ras Abu Fontas A",
+        "capacity_m3_day": 250000,
+        "capacity_migd": 55,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 1981,
+        "operator": "KAHRAMAA",
+        "cost_usd_million": 120,
+        "description_en": "Historic plant established 1981. Expanded to 55 MIGD.",
+        "description_ar": "محطة تاريخية أنشئت ١٩٨١.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.4,
+          24.95
+        ]
+      },
+      "properties": {
+        "country": "Qatar",
+        "plant_name": "Umm Al Houl",
+        "capacity_m3_day": 545000,
+        "capacity_migd": 120,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "QEWC, Qatar Petroleum",
+        "cost_usd_million": 950,
+        "description_en": "Major RO expansion. 120 MIGD water + 2,520 MW power.",
+        "description_ar": "توسعة RO كبرى. ١٢٠ مليون جالون يومياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.6333,
+          26.1167
+        ]
+      },
+      "properties": {
+        "country": "Bahrain",
+        "plant_name": "Al Dur 2",
+        "capacity_m3_day": 227000,
+        "capacity_migd": 50,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2023,
+        "operator": "SIDEM",
+        "cost_usd_million": 180,
+        "description_en": "Modern RO plant with 50 MIGD total capacity.",
+        "description_ar": "محطة RO حديثة بطاقة ٥٠ مليون جالون.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.62,
+          26.145
+        ]
+      },
+      "properties": {
+        "country": "Bahrain",
+        "plant_name": "Sitra",
+        "capacity_m3_day": 100000,
+        "capacity_migd": 22,
+        "technology": "Multi-Stage Flash (MSF)",
+        "year_commissioned": 1985,
+        "operator": "EWA",
+        "cost_usd_million": 70,
+        "description_en": "Historic Sitra complex built 1981-1987. MSF technology.",
+        "description_ar": "مجمع سترة التاريخي. تقنية MSF.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.6,
+          25.8167
+        ]
+      },
+      "properties": {
+        "country": "Bahrain",
+        "plant_name": "Durrat Al Bahrain",
+        "capacity_m3_day": 23000,
+        "capacity_migd": 5,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2015,
+        "operator": "EWA",
+        "cost_usd_million": 45,
+        "description_en": "Serves Durrat Al Bahrain resort. 5 MIGD capacity.",
+        "description_ar": "تخدم مشروع درة البحرين.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0064,
+          29.5269
+        ]
+      },
+      "properties": {
+        "country": "Jordan",
+        "plant_name": "Aqaba-Amman National Carrier",
+        "capacity_m3_day": 851000,
+        "capacity_migd": 187,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2028,
+        "operator": "Meridiam, SUEZ",
+        "cost_usd_million": 4000,
+        "description_en": "World's second-largest single-phase desalination. 445 km pipeline to Amman.",
+        "description_ar": "ثاني أكبر محطة تحلية عالمياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.01,
+          29.53
+        ]
+      },
+      "properties": {
+        "country": "Jordan",
+        "plant_name": "Aqaba Red Sea",
+        "capacity_m3_day": 15000,
+        "capacity_migd": 3.3,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2010,
+        "operator": "Aqaba Water Company",
+        "cost_usd_million": 25,
+        "description_en": "Small existing RO plant in Aqaba city.",
+        "description_ar": "محطة RO صغيرة في العقبة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6,
+          29.3
+        ]
+      },
+      "properties": {
+        "country": "Jordan",
+        "plant_name": "Disi Water Conveyance",
+        "capacity_m3_day": 100000,
+        "capacity_migd": 22,
+        "technology": "Groundwater (fossil aquifer)",
+        "year_commissioned": 2013,
+        "operator": "Ministry of Water",
+        "cost_usd_million": 1100,
+        "description_en": "Critical water infrastructure. Taps Disi fossil aquifer. 325 km pipeline.",
+        "description_ar": "بنية تحتية مائية حرجة. خزان الديسي الأحفوري.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6333,
+          35.85
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Magtaa",
+        "capacity_m3_day": 500000,
+        "capacity_migd": 110,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2013,
+        "operator": "AEC, Tedagua",
+        "cost_usd_million": 650,
+        "description_en": "Largest desalination plant in Africa. 500,000 m3/day.",
+        "description_ar": "أكبر محطة تحلية في أفريقيا.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2656,
+          35.36
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Beni Saf",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2007,
+        "operator": "GEIDA",
+        "cost_usd_million": 280,
+        "description_en": "10-unit RO plant. 200,000 m3/day.",
+        "description_ar": "محطة RO ب١٠ وحدات.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0797,
+          36.7514
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Hamma",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2008,
+        "operator": "AEC",
+        "cost_usd_million": 310,
+        "description_en": "200,000 m3/day RO plant in Algiers capital.",
+        "description_ar": "محطة RO في الجزائر العاصمة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.09,
+          35.93
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Mostaganem",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2011,
+        "operator": "AEC",
+        "cost_usd_million": 305,
+        "description_en": "200,000 m3/day RO facility in northwest Algeria.",
+        "description_ar": "منشأة RO في شمال غرب الجزائر.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.3167,
+          36.5167
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Tenes",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2013,
+        "operator": "AEC",
+        "cost_usd_million": 295,
+        "description_en": "200,000 m3/day RO plant in Chlef province.",
+        "description_ar": "محطة RO في ولاية الشلف.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.2167,
+          36.3167
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Souk Tlata",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2010,
+        "operator": "AEC",
+        "cost_usd_million": 300,
+        "description_en": "200,000 m3/day RO desalination.",
+        "description_ar": "تحلية RO بطاقة ٢٠٠ ألف م³.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6333,
+          35.1833
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Honaine",
+        "capacity_m3_day": 200000,
+        "capacity_migd": 44,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2012,
+        "operator": "AEC",
+        "cost_usd_million": 290,
+        "description_en": "200,000 m3/day RO plant. Serves Tlemcen province.",
+        "description_ar": "محطة RO تخدم ولاية تلمسان.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7333,
+          36.6667
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Fouka",
+        "capacity_m3_day": 120000,
+        "capacity_migd": 26,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2010,
+        "operator": "AEC",
+        "cost_usd_million": 180,
+        "description_en": "120,000 m3/day RO plant near Algiers.",
+        "description_ar": "محطة RO قرب الجزائر العاصمة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9,
+          36.8833
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Skikda",
+        "capacity_m3_day": 100000,
+        "capacity_migd": 22,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2009,
+        "operator": "AEC",
+        "cost_usd_million": 140,
+        "description_en": "100,000 m3/day RO facility in Skikda.",
+        "description_ar": "منشأة RO في سكيكدة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.7167,
+          36.9
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Cap Djinet",
+        "capacity_m3_day": 100000,
+        "capacity_migd": 22,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2011,
+        "operator": "AEC",
+        "cost_usd_million": 145,
+        "description_en": "100,000 m3/day RO plant east of Algiers.",
+        "description_ar": "محطة RO شرق الجزائر.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5,
+          35.7833
+        ]
+      },
+      "properties": {
+        "country": "Algeria",
+        "plant_name": "Oran El Mactaa",
+        "capacity_m3_day": 100000,
+        "capacity_migd": 22,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2014,
+        "operator": "AEC",
+        "cost_usd_million": 135,
+        "description_en": "Supplementary plant for Oran region.",
+        "description_ar": "محطة تكميلية لمنطقة وهران.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.32,
+          31.265
+        ]
+      },
+      "properties": {
+        "country": "Egypt",
+        "plant_name": "East Port Said",
+        "capacity_m3_day": 150000,
+        "capacity_migd": 33,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2021,
+        "operator": "Metito, Orascom",
+        "cost_usd_million": 130,
+        "description_en": "Largest RO plant in Egypt. 150,000 m3/day.",
+        "description_ar": "أكبر محطة RO في مصر.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.33,
+          27.9158
+        ]
+      },
+      "properties": {
+        "country": "Egypt",
+        "plant_name": "Sharm El Sheikh",
+        "capacity_m3_day": 40000,
+        "capacity_migd": 8.8,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2015,
+        "operator": "NOPW",
+        "cost_usd_million": 45,
+        "description_en": "RO plant serving Red Sea tourist destination.",
+        "description_ar": "محطة RO تخدم الوجهة السياحية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.8116,
+          27.2579
+        ]
+      },
+      "properties": {
+        "country": "Egypt",
+        "plant_name": "Hurghada",
+        "capacity_m3_day": 50000,
+        "capacity_migd": 11,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2016,
+        "operator": "NOPW",
+        "cost_usd_million": 52,
+        "description_en": "Red Sea resort city desalination. 50,000 m3/day.",
+        "description_ar": "تحلية مدينة منتجع البحر الأحمر.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.95,
+          30.8333
+        ]
+      },
+      "properties": {
+        "country": "Egypt",
+        "plant_name": "El Alamein New City",
+        "capacity_m3_day": 150000,
+        "capacity_migd": 33,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2022,
+        "operator": "Egyptian Armed Forces",
+        "cost_usd_million": 180,
+        "description_en": "Serves new El Alamein megacity. 150,000 m3/day.",
+        "description_ar": "تخدم مدينة العلمين الجديدة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.0,
+          31.0
+        ]
+      },
+      "properties": {
+        "country": "Egypt",
+        "plant_name": "Egypt Expansion Program",
+        "capacity_m3_day": 2700000,
+        "capacity_migd": 594,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2030,
+        "operator": "TSFE",
+        "cost_usd_million": 3000,
+        "description_en": "Mega expansion targeting 2.7 million m3/day by 2030.",
+        "description_ar": "برنامج توسع ضخم يستهدف ٢٧ مليون م³ يومياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6,
+          30.4167
+        ]
+      },
+      "properties": {
+        "country": "Morocco",
+        "plant_name": "Agadir Phase 1",
+        "capacity_m3_day": 275000,
+        "capacity_migd": 60.5,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2021,
+        "operator": "Cox (Spain)",
+        "cost_usd_million": 400,
+        "description_en": "Largest desalination plant in Morocco. 275,000 m3/day.",
+        "description_ar": "أكبر محطة تحلية في المغرب.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6005,
+          30.417
+        ]
+      },
+      "properties": {
+        "country": "Morocco",
+        "plant_name": "Agadir Phase 2",
+        "capacity_m3_day": 125000,
+        "capacity_migd": 27.5,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2026,
+        "operator": "AMEA Power + Cox",
+        "cost_usd_million": 250,
+        "description_en": "Expansion to 400,000 m3/day total. Powered by 150 MW wind.",
+        "description_ar": "توسعة إلى ٤٠٠ ألف م³ يومياً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2,
+          27.15
+        ]
+      },
+      "properties": {
+        "country": "Morocco",
+        "plant_name": "Laayoune",
+        "capacity_m3_day": 26000,
+        "capacity_migd": 5.7,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2020,
+        "operator": "ONEE",
+        "cost_usd_million": 85,
+        "description_en": "Largest plant in Western Sahara region. 26,000 m3/day.",
+        "description_ar": "أكبر محطة في منطقة الصحراء الغربية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.9317,
+          35.245
+        ]
+      },
+      "properties": {
+        "country": "Morocco",
+        "plant_name": "Al-Hoceima",
+        "capacity_m3_day": 17300,
+        "capacity_migd": 3.8,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2019,
+        "operator": "ONEE",
+        "cost_usd_million": 60,
+        "description_en": "Northern Morocco coastal plant.",
+        "description_ar": "محطة ساحل شمال المغرب.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2333,
+          32.3
+        ]
+      },
+      "properties": {
+        "country": "Morocco",
+        "plant_name": "Safi",
+        "capacity_m3_day": 10000,
+        "capacity_migd": 2.2,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "ONEE",
+        "cost_usd_million": 35,
+        "description_en": "Medium-scale coastal desalination.",
+        "description_ar": "تحلية ساحلية متوسطة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8583,
+          33.875
+        ]
+      },
+      "properties": {
+        "country": "Tunisia",
+        "plant_name": "Djerba",
+        "capacity_m3_day": 50000,
+        "capacity_migd": 11,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2016,
+        "operator": "SONEDE",
+        "cost_usd_million": 75,
+        "description_en": "Island desalination plant. 50,000 m3/day.",
+        "description_ar": "محطة تحلية جزيرة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.76,
+          34.74
+        ]
+      },
+      "properties": {
+        "country": "Tunisia",
+        "plant_name": "Sfax",
+        "capacity_m3_day": 30000,
+        "capacity_migd": 6.6,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2018,
+        "operator": "SONEDE",
+        "cost_usd_million": 48,
+        "description_en": "Coastal city desalination. Serves Sfax.",
+        "description_ar": "تحلية مدينة ساحلية. تخدم صفاقس.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6369,
+          35.8256
+        ]
+      },
+      "properties": {
+        "country": "Tunisia",
+        "plant_name": "Sousse",
+        "capacity_m3_day": 20000,
+        "capacity_migd": 4.4,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2019,
+        "operator": "SONEDE",
+        "cost_usd_million": 35,
+        "description_en": "Tourist region desalination. 20,000 m3/day.",
+        "description_ar": "تحلية منطقة سياحية.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9789,
+          32.0842
+        ]
+      },
+      "properties": {
+        "country": "Libya",
+        "plant_name": "Tobruk",
+        "capacity_m3_day": 20000,
+        "capacity_migd": 4.4,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2015,
+        "operator": "General Desalination Company",
+        "cost_usd_million": 28,
+        "description_en": "Coastal RO plant serving Tobruk city.",
+        "description_ar": "محطة RO ساحلية تخدم طبرق.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0686,
+          32.1167
+        ]
+      },
+      "properties": {
+        "country": "Libya",
+        "plant_name": "Benghazi",
+        "capacity_m3_day": 15000,
+        "capacity_migd": 3.3,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2012,
+        "operator": "General Desalination Company",
+        "cost_usd_million": 22,
+        "description_en": "Small coastal desalination. 15,000 m3/day.",
+        "description_ar": "تحلية ساحلية صغيرة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.0187,
+          12.7855
+        ]
+      },
+      "properties": {
+        "country": "Yemen",
+        "plant_name": "Aden",
+        "capacity_m3_day": 8000,
+        "capacity_migd": 1.76,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2014,
+        "operator": "Local Water Corporation",
+        "cost_usd_million": 12,
+        "description_en": "Small coastal RO plant in Aden.",
+        "description_ar": "محطة RO ساحلية صغيرة في عدن.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.25,
+          13.3167
+        ]
+      },
+      "properties": {
+        "country": "Yemen",
+        "plant_name": "Mokha",
+        "capacity_m3_day": 5000,
+        "capacity_migd": 1.1,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2016,
+        "operator": "Local Water Corporation",
+        "cost_usd_million": 8,
+        "description_en": "Very small coastal desalination. 5,000 m3/day.",
+        "description_ar": "تحلية ساحلية صغيرة جداً.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.4667,
+          31.5
+        ]
+      },
+      "properties": {
+        "country": "Palestine",
+        "plant_name": "Gaza Central",
+        "capacity_m3_day": 55000,
+        "capacity_migd": 12,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2017,
+        "operator": "Palestinian Water Authority",
+        "cost_usd_million": 45,
+        "description_en": "Brackish groundwater desalination for Gaza Strip. 55,000 m3/day.",
+        "description_ar": "تحلية المياه الجوفية المالحة لقطاع غزة.",
+        "image_url": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.85,
+          34.4333
+        ]
+      },
+      "properties": {
+        "country": "Lebanon",
+        "plant_name": "Tripoli Pilot",
+        "capacity_m3_day": 3000,
+        "capacity_migd": 0.66,
+        "technology": "Reverse Osmosis (RO)",
+        "year_commissioned": 2019,
+        "operator": "Ministry of Energy & Water",
+        "cost_usd_million": 5,
+        "description_en": "Small pilot RO plant. 3,000 m3/day.",
+        "description_ar": "محطة RO تجريبية صغيرة.",
+        "image_url": ""
+      }
+    }
+  ]
+}

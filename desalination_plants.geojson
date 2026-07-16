@@ -1,0 +1,873 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ras Al-Khair",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 2998000,
+        "tech": "MSF & RO",
+        "year": 2014
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.1389,
+          27.5367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shoaiba",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 600000,
+        "tech": "MSF",
+        "year": 2010
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5167,
+          20.6833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jubail (JWAP)",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 800000,
+        "tech": "MSF & RO",
+        "year": 2014
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.6225,
+          27.0046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yanbu 4",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 450000,
+        "tech": "RO",
+        "year": 2023
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.25,
+          23.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Al Khafji Solar",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 90000,
+        "tech": "RO (Solar)",
+        "year": 2018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.4833,
+          28.4167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rabigh 3",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 600000,
+        "tech": "RO",
+        "year": 2022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.0,
+          22.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jeddah 3 & 4",
+        "country": "Saudi Arabia",
+        "capacity_m3d": 300000,
+        "tech": "MSF",
+        "year": 1982
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.17,
+          21.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jebel Ali",
+        "country": "UAE",
+        "capacity_m3d": 2228000,
+        "tech": "MSF",
+        "year": 2013
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.0272,
+          25.0564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fujairah F2",
+        "country": "UAE",
+        "capacity_m3d": 590000,
+        "tech": "MSF & RO",
+        "year": 2011
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3264,
+          25.1288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Taweelah",
+        "country": "UAE",
+        "capacity_m3d": 909200,
+        "tech": "RO",
+        "year": 2022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.7167,
+          24.6833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Umm Al Quwain",
+        "country": "UAE",
+        "capacity_m3d": 681900,
+        "tech": "RO",
+        "year": 2024
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.5553,
+          25.5647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shuweihat 1 & 2",
+        "country": "UAE",
+        "capacity_m3d": 454000,
+        "tech": "MSF",
+        "year": 2004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.6,
+          24.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mirfa",
+        "country": "UAE",
+        "capacity_m3d": 227000,
+        "tech": "MSF & RO",
+        "year": 2017
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3667,
+          24.0667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Az-Zour North",
+        "country": "Kuwait",
+        "capacity_m3d": 486000,
+        "tech": "MSF & RO",
+        "year": 2016
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.35,
+          28.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Doha East & West",
+        "country": "Kuwait",
+        "capacity_m3d": 970000,
+        "tech": "MSF & RO",
+        "year": 1983
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8,
+          29.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shuwaikh",
+        "country": "Kuwait",
+        "capacity_m3d": 227000,
+        "tech": "MSF",
+        "year": 1960
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.93,
+          29.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ras Abu Fontas A & B",
+        "country": "Qatar",
+        "capacity_m3d": 1065000,
+        "tech": "MSF & RO",
+        "year": 1994
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5708,
+          25.2567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Umm Al Houl",
+        "country": "Qatar",
+        "capacity_m3d": 620500,
+        "tech": "MSF & RO",
+        "year": 2016
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.63,
+          25.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ras Laffan B & C",
+        "country": "Qatar",
+        "capacity_m3d": 740000,
+        "tech": "MSF & MED",
+        "year": 2011
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.55,
+          25.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Al Hidd",
+        "country": "Bahrain",
+        "capacity_m3d": 409000,
+        "tech": "MSF",
+        "year": 2000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.67,
+          26.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Al Dur",
+        "country": "Bahrain",
+        "capacity_m3d": 218000,
+        "tech": "RO",
+        "year": 2012
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.62,
+          25.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barka 1 & 2",
+        "country": "Oman",
+        "capacity_m3d": 300000,
+        "tech": "MSF & RO",
+        "year": 2003
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.88,
+          23.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Al Ghubrah 1 & 3",
+        "country": "Oman",
+        "capacity_m3d": 600000,
+        "tech": "MSF & RO",
+        "year": 1976
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.41,
+          23.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sohar",
+        "country": "Oman",
+        "capacity_m3d": 250000,
+        "tech": "RO",
+        "year": 2007
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.73,
+          24.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Qurriyat",
+        "country": "Oman",
+        "capacity_m3d": 200000,
+        "tech": "RO",
+        "year": 2018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.92,
+          23.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barka 4",
+        "country": "Oman",
+        "capacity_m3d": 281000,
+        "tech": "RO",
+        "year": 2018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.86,
+          23.69
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sur",
+        "country": "Oman",
+        "capacity_m3d": 80000,
+        "tech": "RO",
+        "year": 2009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.53,
+          22.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Salalah",
+        "country": "Oman",
+        "capacity_m3d": 69000,
+        "tech": "RO",
+        "year": 2017
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.09,
+          17.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Galala (Ain Sukhna)",
+        "country": "Egypt",
+        "capacity_m3d": 150000,
+        "tech": "RO",
+        "year": 2020
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.35,
+          29.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "El Alamein",
+        "country": "Egypt",
+        "capacity_m3d": 150000,
+        "tech": "RO",
+        "year": 2021
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.95,
+          30.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hurghada",
+        "country": "Egypt",
+        "capacity_m3d": 100000,
+        "tech": "RO",
+        "year": 2019
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.81,
+          27.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sharm El Sheikh",
+        "country": "Egypt",
+        "capacity_m3d": 80000,
+        "tech": "RO",
+        "year": 2018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.33,
+          27.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "East Port Said",
+        "country": "Egypt",
+        "capacity_m3d": 100000,
+        "tech": "RO",
+        "year": 2022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.3,
+          31.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hamma (Algiers)",
+        "country": "Algeria",
+        "capacity_m3d": 200000,
+        "tech": "RO",
+        "year": 2008
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.0796,
+          36.7515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Beni Saf",
+        "country": "Algeria",
+        "capacity_m3d": 200000,
+        "tech": "RO",
+        "year": 2009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2653,
+          35.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cap Djinet",
+        "country": "Algeria",
+        "capacity_m3d": 100000,
+        "tech": "RO",
+        "year": 2012
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.6897,
+          36.8453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Magtaa (Oran)",
+        "country": "Algeria",
+        "capacity_m3d": 500000,
+        "tech": "RO",
+        "year": 2014
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7,
+          35.77
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fouka (Tipasa)",
+        "country": "Algeria",
+        "capacity_m3d": 120000,
+        "tech": "RO",
+        "year": 2011
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.73,
+          36.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cap Blanc (Oran)",
+        "country": "Algeria",
+        "capacity_m3d": 300000,
+        "tech": "RO",
+        "year": 2024
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.55,
+          35.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Agadir",
+        "country": "Morocco",
+        "capacity_m3d": 275000,
+        "tech": "RO",
+        "year": 2022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.6,
+          30.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Casablanca (under const.)",
+        "country": "Morocco",
+        "capacity_m3d": 822000,
+        "tech": "RO",
+        "year": 2026
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.8,
+          33.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Laayoune",
+        "country": "Morocco",
+        "capacity_m3d": 26000,
+        "tech": "RO",
+        "year": 2015
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.2,
+          27.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jorf Lasfar",
+        "country": "Morocco",
+        "capacity_m3d": 100000,
+        "tech": "RO",
+        "year": 2021
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.63,
+          33.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Djerba",
+        "country": "Tunisia",
+        "capacity_m3d": 50000,
+        "tech": "RO",
+        "year": 2018
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.85,
+          33.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sfax",
+        "country": "Tunisia",
+        "capacity_m3d": 50000,
+        "tech": "RO",
+        "year": 2020
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.76,
+          34.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sousse",
+        "country": "Tunisia",
+        "capacity_m3d": 50000,
+        "tech": "RO",
+        "year": 2022
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6,
+          35.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gabès",
+        "country": "Tunisia",
+        "capacity_m3d": 50000,
+        "tech": "RO",
+        "year": 2023
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1,
+          33.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tripoli West",
+        "country": "Libya",
+        "capacity_m3d": 120000,
+        "tech": "MSF",
+        "year": 1984
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0,
+          32.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zuwarah",
+        "country": "Libya",
+        "capacity_m3d": 40000,
+        "tech": "RO",
+        "year": 2005
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.08,
+          32.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aqaba-Amman (under const.)",
+        "country": "Jordan",
+        "capacity_m3d": 851000,
+        "tech": "RO",
+        "year": 2029
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.0,
+          29.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Doraleh",
+        "country": "Djibouti",
+        "capacity_m3d": 22500,
+        "tech": "RO",
+        "year": 2021
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.08,
+          11.59
+        ]
+      }
+    }
+  ]
+}
+

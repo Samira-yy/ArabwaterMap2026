@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [58.4137, 23.6019] },
+      "properties": {
+        "plant_name": "محطة الغبرة للتحلية",
+        "plant_name_en": "Ghubrah II Desalination Plant",
+        "city": "مسقط",
+        "governorate": "مسقط",
+        "capacity_m3_day": 191000,
+        "technology": "MSF / RO",
+        "year_commissioned": 2009,
+        "operator": "Al Ghubrah Power & Water Company",
+        "status": "operational",
+        "description_ar": "محطة الغبرة الثانية للطاقة وتحلية المياه في مسقط. تخدم العاصمة بطاقة 191,000 م³/يوم.",
+        "description_en": "Ghubrah II Power & Desalination Plant serving Muscat capital with 191,000 m³/day."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [58.38, 23.58] },
+      "properties": {
+        "plant_name": "محطة الغبرة III (قيد الإنشاء)",
+        "plant_name_en": "Ghubrah III Desalination Plant",
+        "city": "مسقط",
+        "governorate": "مسقط",
+        "capacity_m3_day": 300000,
+        "technology": "SWRO",
+        "year_commissioned": 2027,
+        "operator": "Nama PWP",
+        "status": "under_construction",
+        "description_ar": "محطة الغبرة الثالثة قيد الإنشاء بطاقة 300,000 م³/يوم، متوقع تشغيلها في 2027. ستعالج أكثر من 50٪ من طاقة تحلية المياه في عُمان.",
+        "description_en": "Ghubrah III under construction, 300,000 m³/day, expected 2027. Will treat over 50% of Oman's desalination capacity."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [58.895, 23.285] },
+      "properties": {
+        "plant_name": "محطة القريات للتحلية",
+        "plant_name_en": "Qurayyat Desalination Plant",
+        "city": "القريات",
+        "governorate": "مسقط",
+        "capacity_m3_day": 200000,
+        "technology": "SWRO",
+        "year_commissioned": 2025,
+        "operator": "Iv3 Aqua / Hyflux",
+        "status": "operational",
+        "description_ar": "محطة القريات للتحلية بالتناضح العكسي جنوب مسقط بطاقة 200,000 م³/يوم. تصنف ضمن أكبر 5٪ من محطات التحلية في العالم.",
+        "description_en": "Qurayyat SWRO desalination plant south of Muscat, 200,000 m³/day. Ranks in the top 5% of the world's largest plants."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [57.9742, 23.7075] },
+      "properties": {
+        "plant_name": "محطة بركاء IV للتحلية",
+        "plant_name_en": "Barka IV Desalination Plant",
+        "city": "الرميس، بركاء",
+        "governorate": "الباطنة الجنوبية",
+        "capacity_m3_day": 281000,
+        "technology": "SWRO",
+        "year_commissioned": 2018,
+        "operator": "Gulf Barka Desalination",
+        "status": "operational",
+        "description_ar": "أكبر محطة تحلية في عُمان عند إنشائها. تقع في الباطنة الجنوبية وتنتج 281,000 م³/يوم من مياه الشرب.",
+        "description_en": "Oman's largest desalination plant at launch. Located in South Batinah, producing 281,000 m³/day of drinking water."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [57.915, 23.763] },
+      "properties": {
+        "plant_name": "محطة بركاء V للتحلية",
+        "plant_name_en": "Barka V Desalination Plant",
+        "city": "بركاء",
+        "governorate": "الباطنة الجنوبية",
+        "capacity_m3_day": 105000,
+        "technology": "SWRO",
+        "year_commissioned": 2024,
+        "operator": "LG Water Solutions / Acwa Power",
+        "status": "operational",
+        "description_ar": "محطة بركاء الخامسة دخلت الخدمة يونيو 2024 بطاقة 105,000 م³/يوم. أكبر محطة في منطقة جنوب الباطنة.",
+        "description_en": "Barka V entered service June 2024 with 105,000 m³/day. Largest plant in South Batinah region, serving 800,000 residents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [56.699, 24.338] },
+      "properties": {
+        "plant_name": "محطة صحار IV للتحلية",
+        "plant_name_en": "Sohar IV Desalination Plant",
+        "city": "صحار",
+        "governorate": "الباطنة الشمالية",
+        "capacity_m3_day": 250000,
+        "technology": "SWRO",
+        "year_commissioned": 2019,
+        "operator": "Sacyr Water / Myah Gulf Oman",
+        "status": "operational",
+        "description_ar": "ثاني أكبر محطة تحلية في عُمان. تقع في ميناء صحار وتخدم أكثر من 500,000 شخص في شمال الباطنة. استثمار 200 مليون يورو.",
+        "description_en": "Second largest desalination plant in Oman. Located in Sohar Port, serves 500,000+ people in North Batinah. €200M investment."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [59.453, 22.622] },
+      "properties": {
+        "plant_name": "محطة صور للتحلية",
+        "plant_name_en": "Sur Desalination Plant",
+        "city": "صور",
+        "governorate": "جنوب الشرقية",
+        "capacity_m3_day": 131837,
+        "technology": "SWRO",
+        "year_commissioned": 2007,
+        "operator": "Veolia / Suez",
+        "status": "operational",
+        "description_ar": "محطة صور للتحلية تخدم أكثر من 600,000 نسمة. تشغّلها شركة فيوليا وأنتجت 400 مليون م³ منذ 2007.",
+        "description_en": "Sur desalination plant serving 600,000+ inhabitants. Operated by Veolia, produced 400M m³ since 2007."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [54.4901, 17.0387] },
+      "properties": {
+        "plant_name": "محطة صلالة للتحلية",
+        "plant_name_en": "Salalah Desalination Plant",
+        "city": "صلالة - طاقة",
+        "governorate": "ظفار",
+        "capacity_m3_day": 95000,
+        "technology": "SWRO",
+        "year_commissioned": 2020,
+        "operator": "ACWA Power / Veolia / DIDIC",
+        "status": "operational",
+        "description_ar": "أول محطة تحلية مستقلة في ظفار. طاقتها 95,000 م³/يوم بعقد تشغيل 20 عاماً مع شركة أكوا باور وفيوليا.",
+        "description_en": "First standalone desalination plant in Dhofar. 95,000 m³/day under a 20-year contract with ACWA Power and Veolia."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [57.7, 19.64] },
+      "properties": {
+        "plant_name": "محطة الدقم للتحلية",
+        "plant_name_en": "Duqm Desalination Plant",
+        "city": "الدقم",
+        "governorate": "الوسطى",
+        "capacity_m3_day": 60000,
+        "technology": "SWRO",
+        "year_commissioned": 2019,
+        "operator": "SEZAD / PAEW",
+        "status": "operational",
+        "description_ar": "محطة الدقم للتحلية تدعم المنطقة الاقتصادية الخاصة بطاقة 60,000 م³/يوم.",
+        "description_en": "Duqm desalination plant supporting the Special Economic Zone with 60,000 m³/day capacity."
+      }
+    }
+  ]
+}

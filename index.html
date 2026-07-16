@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خريطة المياه العربية — اليوم العالمي للمياه 2026</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+Arabic:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Water particle canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Ambient wave rings -->
+  <div id="wave-rings">
+    <div class="ring"></div>
+    <div class="ring"></div>
+    <div class="ring"></div>
+  </div>
+
+  <!-- Arabic Voice narration -->
+  <audio id="narration-audio" src="narration.mp3" preload="auto"></audio>
+
+  <!-- Top header bar -->
+  <div id="topbar">
+    <div class="topbar-left">
+      <span class="drop-icon">💧</span>
+      <div class="topbar-titles">
+        <span class="topbar-main" id="title-main">خريطة المياه العربية</span>
+        <span class="topbar-sub" id="title-sub">اليوم العالمي للمياه 2026</span>
+      </div>
+    </div>
+
+    <!-- Country progress dots -->
+    <div id="tour-dots"></div>
+
+    <div class="topbar-right">
+      <button id="btn-scarcity" class="mode-btn active" data-en="🔥 Scarcity"    data-ar="🔥 الشُح">🔥 الشُح</button>
+      <button id="btn-gw"       class="mode-btn"        data-en="⛰️ Groundwater" data-ar="⛰️ الجوفية">⛰️ الجوفية</button>
+      <button id="btn-desal"    class="mode-btn"        data-en="🌊 Desalination" data-ar="🌊 التحلية">🌊 التحلية</button>
+      <button id="voice-btn"    class="voice-btn" title="تشغيل التعليق الصوتي">🔊</button>
+      <button id="lang-btn"     class="lang-btn">English</button>
+    </div>
+  </div>
+
+  <!-- Map -->
+  <div id="map"></div>
+
+  <!-- Bottom info card -->
+  <div id="info-card">
+    <div id="card-inner">
+
+      <!-- Country name + tour controls -->
+      <div id="card-header">
+        <div id="card-name-block">
+          <div id="card-flag">🌍</div>
+          <div>
+            <div id="country-name">جارٍ التحميل…</div>
+            <div id="country-sub"></div>
+          </div>
+        </div>
+        <div id="tour-controls">
+          <button id="prev-btn" class="nav-btn" title="السابق">›</button>
+          <button id="play-pause-btn" class="play-btn" title="إيقاف مؤقت">⏸</button>
+          <button id="next-btn" class="nav-btn" title="التالي">‹</button>
+        </div>
+      </div>
+
+      <!-- Stats grid -->
+      <div id="stats-grid">
+        <div class="stat-card" id="sc-scarcity">
+          <div class="stat-icon">🔥</div>
+          <div class="stat-label" data-key="scarcity" data-ar="شُح المياه" data-en="Water Scarcity">شُح المياه</div>
+          <div class="stat-value" id="scarcity-value">—</div>
+        </div>
+        <div class="stat-card" id="sc-percap">
+          <div class="stat-icon">💦</div>
+          <div class="stat-label" data-key="percap" data-ar="للفرد" data-en="Per Capita">للفرد</div>
+          <div class="stat-value" id="percap-value">—</div>
+        </div>
+        <div class="stat-card" id="sc-agri">
+          <div class="stat-icon">🌾</div>
+          <div class="stat-label" data-key="agri" data-ar="الزراعة" data-en="Agriculture">الزراعة</div>
+          <div class="stat-value" id="agri-value">—</div>
+        </div>
+        <div class="stat-card" id="sc-gw">
+          <div class="stat-icon">⛰️</div>
+          <div class="stat-label" data-key="gw" data-ar="المياه الجوفية" data-en="Groundwater">المياه الجوفية</div>
+          <div class="stat-value" id="gw-value">—</div>
+        </div>
+        <div class="stat-card" id="sc-desal">
+          <div class="stat-icon">🌊</div>
+          <div class="stat-label" data-key="desal" data-ar="التحلية" data-en="Desalination">التحلية</div>
+          <div class="stat-value" id="desal-value">—</div>
+        </div>
+        <div class="stat-card" id="sc-withdrawal">
+          <div class="stat-icon">📊</div>
+          <div class="stat-label" data-key="withdrawal" data-ar="السحب" data-en="Withdrawal">السحب</div>
+          <div class="stat-value" id="withdrawal-value">—</div>
+        </div>
+      </div>
+
+      <!-- Desal badge -->
+      <div id="desal-badge"></div>
+
+    </div>
+
+    <!-- Tour progress bar -->
+    <div id="progress-bar"><div id="progress-fill"></div></div>
+  </div>
+
+  <!-- Toggle desal & legend -->
+  <div id="sidebar-controls">
+    <button id="toggle-desal" class="ctrl-btn" data-ar="💧 إخفاء المحطات" data-en="💧 Hide Plants">💧 إخفاء المحطات</button>
+    <button id="toggle-oman"  class="ctrl-btn oman-btn" data-ar="🇴🇲 محطات عُمان" data-en="🇴🇲 Oman Plants">🇴🇲 محطات عُمان</button>
+    <div id="legend"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
